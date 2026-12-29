@@ -14,7 +14,7 @@ export default function Lorem({ paragraphCount }) {
   });
 
   const paragraphList = lorem
-    .generateParagraph(paragraphCount)
+    .generateParagraphs(paragraphCount)
     .split('\n');
 
   return <>
