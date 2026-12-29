@@ -1,6 +1,6 @@
-import Header from './Header';
-import Footer from './Footer';
-import Lorem from './Lorem';
+import Header from './partials/Header';
+import Footer from './partials/Footer';
+import Lorem from './parts/Lorem';
 
 export default function App() {
   return <>
