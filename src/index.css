@@ -61,8 +61,15 @@ footer {
   }
 }
 
-.product-list {
+.product-list,
+.product-detail {
   article {
+
+    a {
+      text-decoration: none;
+      color: black;
+    }
+
     padding: 20px;
     background-color: rgb(187, 210, 187);
     /* contain the floated img */
@@ -82,5 +89,11 @@ footer {
       padding-left: 20px;
       padding-bottom: 20px;
     }
+  }
+}
+
+.product-detail {
+  img {
+    width: 100% !important;
   }
 }

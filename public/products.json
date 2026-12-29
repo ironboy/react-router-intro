@@ -1,16 +1,19 @@
 [
   {
     "id": 1,
+    "slug": "roda-julljus",
     "title": "Röda julljus",
     "description": "Lyxiga, varmt röda ljus."
   },
   {
     "id": 2,
+    "slug": "julpepparkakor",
     "title": "Julpepparkakor",
     "description": "De bästa kakorna din mormor aldrig bakade."
   },
   {
     "id": 3,
+    "slug": "jul-kermit",
     "title": "Jul-Kermit",
     "description": "En söt och mjuk julgroda att gosa med."
   }

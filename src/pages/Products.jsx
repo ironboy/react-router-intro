@@ -1,5 +1,6 @@
-import { useLoaderData } from 'react-router';
+import { useLoaderData, Link } from 'react-router';
 import Lorem from "../parts/Lorem";
+
 
 export default function Products() {
 
@@ -10,12 +11,14 @@ export default function Products() {
   return <>
     <h2>Våra produkter</h2>
     <section className="product-list">
-      {products.map(({ id, title, description }) =>
+      {products.map(({ id, slug, title, description }) =>
         <article key={id}>
-          <h3>{title}</h3>
-          <img src={`/images/${id}.jpg`} />
-          <p>{description}</p>
-          <Lorem paragraphCount={1} />
+          <Link to={`/produkt/${slug}`}>
+            <h3>{title}</h3>
+            <img src={`/images/${id}.jpg`} />
+            <p>{description}</p>
+            <Lorem paragraphCount={1} />
+          </Link>
         </article>
       )}
     </section>

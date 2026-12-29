@@ -1,6 +1,7 @@
 import Start from './pages/Start.jsx';
 import AboutUs from './pages/AboutUs.jsx';
 import Products from './pages/Products.jsx';
+import ProductDetail from './pages/ProductDetail.jsx';
 import NotFound404 from './pages/NotFound404.jsx';
 
 export default [
@@ -23,6 +24,16 @@ export default [
     // a loader that runs before we show the component
     async loader() {
       // load products.json and return the product array
+      return await (await fetch('/products.json')).json();
+    }
+  },
+  {
+    // : -> a parameter we can read whatever is in the route
+    // (it shouldn't actually be ":slug")
+    path: '/produkt/:slug',
+    element: <ProductDetail />,
+    hydrateFallbackElement: <div />,
+    async loader() {
       return await (await fetch('/products.json')).json();
     }
   },
