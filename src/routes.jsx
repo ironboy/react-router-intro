@@ -17,7 +17,14 @@ export default [
   {
     path: '/produkter',
     label: 'Produkter',
-    element: <Products />
+    element: <Products />,
+    // shown while the loader runs on the initial page load
+    hydrateFallbackElement: <div />,
+    // a loader that runs before we show the component
+    async loader() {
+      // load products.json and return the product array
+      return await (await fetch('/products.json')).json();
+    }
   },
   {
     // Catch all, missing page
