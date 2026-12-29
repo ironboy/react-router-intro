@@ -28,12 +28,18 @@ header {
     margin-top: 20px;
 
     a {
-      display: inline-block;
       margin-right: 10px;
       text-decoration: none;
       font-size: 120%;
       color: black;
       font-weight: bold;
+      opacity: 0.8;
+
+      &.active {
+        opacity: 1;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
     }
   }
 }
